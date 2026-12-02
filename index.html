@@ -17,18 +17,24 @@
   <main class="container mt-5">
   <div class="row justify-content-center">
     <div class="col-12 col-md-3">
-      <form>
+      <form id="formContacto" novalidate>
         <div class="mb-3">
           <label for="email" class="form-label">Email</label>
-          <input type="email" class="form-control is-invalid" id="email">
+          <input type="email" class="form-control" id="email" required pattern="[^@\s]+@[^@\s]+\.[^@\s]+">
           <div class="invalid-feedback">
             Por favor, forneça um endereço de email válido.
+          </div>
+          <div class="valid-feedback">
+            perfeito!
           </div>
         </div>
 
         <div class="mb-3">
           <label for="assunto" class="form-label">Assunto</label>
-          <input type="text" class="form-control is-valid" id="assunto" value="sdf">
+          <input type="text" class="form-control" id="assunto" required>
+          <div class="invalid-feedback">
+            Por favor, escreva um assunto.
+          </div>
           <div class="valid-feedback">
             perfeito!
           </div>
@@ -36,15 +42,18 @@
 
         <div class="mb-3">
           <label for="mensagem" class="form-label">Mensagem</label>
-          <textarea class="form-control is-invalid" id="mensagem" rows="4"></textarea>
+          <textarea class="form-control" id="mensagem" rows="4" required></textarea>
           <div class="invalid-feedback">
             Por favor, escreva uma mensagem.
+          </div>
+          <div class="valid-feedback">
+            perfeito!
           </div>
         </div>
 
         <div class="d-flex justify-content-between">
           <button type="submit" class="btn btn-primary">Enviar</button>
-          <button type="button" class="btn btn-secondary">Cancelar</button>
+          <button type="button" class="btn btn-secondary" id="btnCancelar">Cancelar</button>
         </div>
       </form>
     </div>

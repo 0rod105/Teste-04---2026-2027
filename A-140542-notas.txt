@@ -13,8 +13,15 @@ cd js
 echo "//ficheiro de script" > script.js
 touch css/style.css
 history > cmdsTarefa2.txt
-git add.
+git add .
 git commit -m "2ª tarefa concluída: pastas js e css criadas."
 git push
 
 git clone https://github.com/0rod105/Teste-04---2026-2027.git
+git add .
+git commit -m "3ª tarefa concluída"
+git push
+
+git add .
+git commit -m "4ª tarefa"
+git push
