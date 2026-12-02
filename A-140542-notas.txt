@@ -1,0 +1,20 @@
+Nome: Rodrigo Costa
+NMEC: 140542
+
+ls
+touch identificacao.txt
+git init 
+git add identificacao.txt
+git commit -m "Tarefa 1: adiciona o ficheiro de identificação"
+git push
+
+mkdir js css
+cd js
+echo "//ficheiro de script" > script.js
+touch css/style.css
+history > cmdsTarefa2.txt
+git add.
+git commit -m "2ª tarefa concluída: pastas js e css criadas."
+git push
+
+git clone https://github.com/0rod105/Teste-04---2026-2027.git
